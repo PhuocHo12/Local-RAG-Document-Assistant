@@ -1,20 +1,16 @@
 # Local RAG Document Assistant
 
-A lightweight **Retrieval-Augmented Generation (RAG)** system that allows users to query their own documents using a **local LLM powered by Ollama**.
+Built a **Retrieval-Augmented Generation (RAG)** system using
+local LLMs via Ollama.
 
-This project show a **production-style RAG architecture**, including document ingestion, semantic retrieval, and grounded answer generation.
+Features:
+- document ingestion pipeline
+- semantic search with vector embeddings
+- context-aware answer generation
+- modular RAG architecture
+- FastAPI service for query interface
 
----
-
-# Features
-
-* Local LLM inference using **Ollama**
-* Document ingestion pipeline
-* Semantic search with vector embeddings
-* Context-aware question answering
-* Modular RAG architecture
-* FastAPI interface for querying documents
-
+Inspired by production experience deploying RAG systems.
 ---
 
 # System Architecture
@@ -111,6 +107,8 @@ Example pipeline:
 
 ```
 User Question
+    ↓
+FastAPI Server
     ↓
 Retriever
     ↓
