@@ -11,7 +11,6 @@ Features:
 - FastAPI service for query interface
 
 Inspired by production experience deploying RAG systems.
----
 
 # System Architecture
 
